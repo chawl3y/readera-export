@@ -1,0 +1,488 @@
+{
+  "$schema": "http://json-schema.org/schema#",
+  "type": "object",
+  "properties": {
+    "docs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "uri": {
+            "type": "string"
+          },
+          "data": {
+            "type": "object",
+            "properties": {
+              "doc_md5": {
+                "type": "string"
+              },
+              "doc_sha1": {
+                "type": "string"
+              },
+              "doc_active": {
+                "type": "integer"
+              },
+              "doc_format": {
+                "type": "string"
+              },
+              "doc_file_name_title": {
+                "type": "string"
+              },
+              "doc_modified_time": {
+                "type": "integer"
+              },
+              "doc_file_size": {
+                "type": "integer"
+              },
+              "meta_extra_version": {
+                "type": "integer"
+              },
+              "file_modified_time": {
+                "type": "integer"
+              },
+              "doc_colls_count": {
+                "type": "integer"
+              },
+              "doc_embeded_thumb_version": {
+                "type": "integer"
+              },
+              "doc_first_page_thumb_version": {
+                "type": "integer"
+              },
+              "doc_metadata_version": {
+                "type": "integer"
+              },
+              "doc_embedded_fonts_count": {
+                "type": "integer"
+              },
+              "doc_vertical_layout": {
+                "type": "integer"
+              },
+              "doc_delete_time": {
+                "type": "integer"
+              },
+              "doc_last_read_time": {
+                "type": "integer"
+              },
+              "doc_activity_time": {
+                "type": "integer"
+              },
+              "doc_favorites_time": {
+                "type": "integer"
+              },
+              "doc_have_read_time": {
+                "type": "integer"
+              },
+              "doc_to_read_time": {
+                "type": "integer"
+              },
+              "doc_position": {
+                "type": "string"
+              },
+              "doc_bookmarks": {
+                "type": "string"
+              },
+              "doc_search_tips": {
+                "type": "string"
+              },
+              "doc_rating": {
+                "type": "integer"
+              },
+              "file_rename_time": {
+                "type": "integer"
+              },
+              "user_title": {
+                "type": "string"
+              },
+              "user_authors": {
+                "type": "string"
+              },
+              "meta_modified_time": {
+                "type": "integer"
+              },
+              "doc_title": {
+                "type": "string"
+              },
+              "doc_authors": {
+                "type": "string"
+              },
+              "doc_annotation": {
+                "type": "string"
+              },
+              "doc_lang": {
+                "type": "string"
+              },
+              "doc_genres": {
+                "type": "string"
+              },
+              "doc_series": {
+                "type": "string"
+              },
+              "user_series": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "doc_active",
+              "doc_activity_time",
+              "doc_bookmarks",
+              "doc_colls_count",
+              "doc_delete_time",
+              "doc_embedded_fonts_count",
+              "doc_embeded_thumb_version",
+              "doc_favorites_time",
+              "doc_file_name_title",
+              "doc_file_size",
+              "doc_first_page_thumb_version",
+              "doc_format",
+              "doc_have_read_time",
+              "doc_last_read_time",
+              "doc_md5",
+              "doc_metadata_version",
+              "doc_modified_time",
+              "doc_position",
+              "doc_rating",
+              "doc_sha1",
+              "doc_to_read_time",
+              "doc_vertical_layout",
+              "file_modified_time",
+              "meta_extra_version"
+            ]
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "bookmarks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "note_type": {
+                  "type": "integer"
+                },
+                "note_uri": {
+                  "type": "string"
+                },
+                "note_body": {
+                  "type": "string"
+                },
+                "note_data": {
+                  "type": "string"
+                },
+                "note_index": {
+                  "type": "number"
+                },
+                "note_page": {
+                  "type": "integer"
+                },
+                "note_insert_time": {
+                  "type": "integer"
+                },
+                "note_modified_time": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "note_body",
+                "note_data",
+                "note_index",
+                "note_insert_time",
+                "note_modified_time",
+                "note_page",
+                "note_type",
+                "note_uri"
+              ]
+            }
+          },
+          "citations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "note_type": {
+                  "type": "integer"
+                },
+                "note_uri": {
+                  "type": "string"
+                },
+                "note_body": {
+                  "type": "string"
+                },
+                "note_data": {
+                  "type": "string"
+                },
+                "note_index": {
+                  "type": "number"
+                },
+                "note_page": {
+                  "type": "integer"
+                },
+                "note_mark": {
+                  "type": "integer"
+                },
+                "note_insert_time": {
+                  "type": "integer"
+                },
+                "note_modified_time": {
+                  "type": "integer"
+                },
+                "note_extra": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "note_body",
+                "note_data",
+                "note_index",
+                "note_insert_time",
+                "note_mark",
+                "note_modified_time",
+                "note_page",
+                "note_type",
+                "note_uri"
+              ]
+            }
+          },
+          "reviews": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "note_type": {
+                  "type": "integer"
+                },
+                "note_uri": {
+                  "type": "string"
+                },
+                "note_body": {
+                  "type": "string"
+                },
+                "note_mark": {
+                  "type": "integer"
+                },
+                "note_insert_time": {
+                  "type": "integer"
+                },
+                "note_modified_time": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "note_body",
+                "note_insert_time",
+                "note_mark",
+                "note_modified_time",
+                "note_type",
+                "note_uri"
+              ]
+            }
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "link_uri": {
+                  "type": "string"
+                },
+                "file_size": {
+                  "type": "integer"
+                },
+                "file_name": {
+                  "type": "string"
+                },
+                "file_created_time": {
+                  "type": "integer"
+                },
+                "file_upload_time": {
+                  "type": "integer"
+                },
+                "link_broken": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "file_created_time",
+                "file_name",
+                "file_size",
+                "file_upload_time",
+                "link_broken",
+                "link_uri"
+              ]
+            }
+          }
+        },
+        "required": [
+          "aliases",
+          "bookmarks",
+          "citations",
+          "data",
+          "links",
+          "reviews",
+          "uri"
+        ]
+      }
+    },
+    "colls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "uri": {
+            "type": "string"
+          },
+          "data": {
+            "type": "object",
+            "properties": {
+              "coll_title": {
+                "type": "string"
+              },
+              "coll_child": {
+                "type": "integer"
+              },
+              "doc_active_count": {
+                "type": "integer"
+              },
+              "coll_active_time": {
+                "type": "integer"
+              },
+              "coll_modified_time": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "coll_active_time",
+              "coll_child",
+              "coll_modified_time",
+              "coll_title",
+              "doc_active_count"
+            ]
+          },
+          "docs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "data",
+          "docs",
+          "uri"
+        ]
+      }
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "uri": {
+            "type": "string"
+          },
+          "data": {
+            "type": "object",
+            "properties": {
+              "word_uri": {
+                "type": "string"
+              },
+              "word_key": {
+                "type": "string"
+              },
+              "word_title": {
+                "type": "string"
+              },
+              "group_id": {
+                "type": "integer"
+              },
+              "word_color": {
+                "type": "integer"
+              },
+              "word_lang": {
+                "type": "string"
+              },
+              "title_case": {
+                "type": "integer"
+              },
+              "word_insert_time": {
+                "type": "integer"
+              },
+              "word_modified_time": {
+                "type": "integer"
+              }
+            },
+            "required": [
+              "group_id",
+              "title_case",
+              "word_color",
+              "word_insert_time",
+              "word_key",
+              "word_lang",
+              "word_modified_time",
+              "word_title",
+              "word_uri"
+            ]
+          },
+          "ctxs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "ctx_uri": {
+                  "type": "string"
+                },
+                "ctx_title": {
+                  "type": "string"
+                },
+                "ctx_position": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "ctx_position",
+                "ctx_title",
+                "ctx_uri"
+              ]
+            }
+          },
+          "forms": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "form_uri": {
+                  "type": "string"
+                },
+                "form_key": {
+                  "type": "string"
+                },
+                "form_title": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "form_key",
+                "form_title",
+                "form_uri"
+              ]
+            }
+          }
+        },
+        "required": [
+          "ctxs",
+          "data",
+          "forms",
+          "uri"
+        ]
+      }
+    }
+  },
+  "required": [
+    "colls",
+    "docs",
+    "words"
+  ]
+}
