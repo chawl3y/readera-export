@@ -7,7 +7,7 @@
 #         NOTES: 
 #        AUTHOR: C Hawley
 #       CREATED: 2025-05-28
-#       UPDATED: 2025-05-28
+#       UPDATED: 2025-06-19
 #
 #===============================================================================
 
@@ -60,5 +60,9 @@ jq -r '
     end
   ) + "\n---\n"
 ' "$INPUT_FILE" > "$OUTPUT_FILE"
+
+# Fix smart quotes
+
+sed -i 's/[“”]/"/g; s/[‘’]/\x27/g' "$OUTPUT_FILE"
 
 echo "Successfully exported highlights to '$OUTPUT_FILE'"
